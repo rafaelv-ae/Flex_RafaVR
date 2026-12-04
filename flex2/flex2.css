@@ -1,0 +1,13 @@
+.container{
+    display: flex;
+    
+}
+.container .item{
+    background-color: rgba(164, 220, 228, 0.712);
+    margin: 0em 0.1em;
+    width: 33%;
+    height: 5em;
+}
+.container .item p{
+   margin: 0em 0em;
+}

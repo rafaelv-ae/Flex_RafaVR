@@ -1,0 +1,17 @@
+.container{
+    display: flex;
+    min-height: 35em
+
+}
+.container .item-1{
+    background-color: rgb(125, 218, 224);
+    width: 25%;
+    margin: 0.1em;
+    padding: 1em;
+}
+.container .item-2{
+    background-color: rgb(162, 223, 203);
+    width: 75%;
+    margin: 0.1em;
+    padding: 1em;
+}

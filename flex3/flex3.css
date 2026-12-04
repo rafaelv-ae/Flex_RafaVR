@@ -1,0 +1,16 @@
+.container{
+    display: flex;
+    flex-direction: column;
+}
+.container .item{
+    background-color: rgb(178, 252, 242);
+    width: 15em;
+    height: 15em;
+}
+.container .item p{
+    text-align: center;
+    padding-top: 5em;
+    padding-bottom: 5em;
+    font-weight:bolder;
+    font-size: large;
+}
